@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="p-12 max-w-2xl mx-auto leading-relaxed">
@@ -31,9 +33,12 @@ export default function Home() {
         universe arranging itself, and generations of people who pushed a little further than the
         ones before. I’d like to add something to that.
       </p>
-            <p className="mt-4">If any of this resonates, say hello.</p>
+      <p className="mt-4">If any of this resonates, say hello.</p>
 
       <div className="mt-6 flex gap-6">
+        <Link href="/writing" className="underline">
+          Writing
+        </Link>
         <a href="mailto:rajakulendran.nirusan@gmail.com" className="underline">
           Email
         </a>
