@@ -31,7 +31,7 @@ export default function Home() {
         universe arranging itself, and generations of people who pushed a little further than the
         ones before. I’d like to add something to that.
       </p>
-      <p className="mt-4">If any of this resonates, say hello.</p>
+      <p className="mt-4">If any of this resonates, say hello</p>
     </main>
   );
 }
