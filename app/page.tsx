@@ -31,7 +31,29 @@ export default function Home() {
         universe arranging itself, and generations of people who pushed a little further than the
         ones before. I’d like to add something to that.
       </p>
-      <p className="mt-4">If any of this resonates, say hello</p>
+            <p className="mt-4">If any of this resonates, say hello.</p>
+
+      <div className="mt-6 flex gap-6">
+        <a href="mailto:rajakulendran.nirusan@gmail.com" className="underline">
+          Email
+        </a>
+        <a
+          href="https://www.linkedin.com/in/nirusan-rajakulendran-a4a07226/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline"
+        >
+          LinkedIn
+        </a>
+        <a
+          href="https://github.com/nrajakulendran"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline"
+        >
+          GitHub
+        </a>
+      </div>
     </main>
   );
 }
