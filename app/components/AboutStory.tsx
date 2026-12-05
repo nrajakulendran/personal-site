@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 type Part = { lead?: string; text: string };
 
@@ -31,6 +31,13 @@ const pad = (n: number) => String(n).padStart(2, "0");
 
 export default function AboutStory() {
   const [current, setCurrent] = useState(0);
+
+  // Next.js keeps visited pages alive in the background, so the story would
+  // otherwise remember where you left it. Rewind when the page is left, so
+  // every visit starts from the top.
+  useEffect(() => {
+    return () => setCurrent(0);
+  }, []);
   const last = PARTS.length - 1;
   const atEnd = current === last;
 
