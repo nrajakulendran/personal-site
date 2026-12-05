@@ -28,7 +28,7 @@ export default function Hero() {
   }
 
   return (
-    <section className="hero relative mx-auto grid min-h-[calc(100svh-4rem)] w-full max-w-[1280px] items-center gap-12 px-6 pt-16 pb-24 md:grid-cols-2 md:gap-8 md:px-10">
+    <section className="hero relative mx-auto grid min-h-[calc(100svh-4rem)] w-full max-w-[1280px] items-center gap-12 px-6 pt-10 pb-24 md:grid-cols-2 md:pt-6 md:pb-20 md:gap-8 md:px-10">
       <div className="intro order-2 md:order-1">
         <h1 className="text-[clamp(56px,7.4vw,108px)] leading-[0.98] font-light tracking-[-0.045em]">
           Hi there.
@@ -49,7 +49,7 @@ export default function Hero() {
 
       <div className="move order-1 flex justify-center md:order-2">
         <div
-          className="w-full max-w-[360px] md:max-w-[560px]"
+          className="w-full max-w-[360px] md:max-w-[min(560px,calc((100svh-11rem)*0.96))]"
           dangerouslySetInnerHTML={{ __html: SHELL_SVG }}
         />
       </div>
