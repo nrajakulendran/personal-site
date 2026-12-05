@@ -3,8 +3,8 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main className="p-12 max-w-2xl mx-auto leading-relaxed">
-      <h1 className="text-4xl font-bold">Nirusan Rajakulendran</h1>
-      <p className="mt-2 text-lg text-gray-500">I make things to find out what’s possible.</p>
+      <h1 className="text-4xl font-light tracking-tight">Nirusan Rajakulendran</h1>
+      <p className="mt-2 text-lg text-muted">I make things to find out what’s possible.</p>
 
       <p className="mt-10">
         Somewhere above us, light that left a star before anyone had a name for it is still
@@ -36,17 +36,17 @@ export default function Home() {
       <p className="mt-4">If any of this resonates, say hello.</p>
 
       <div className="mt-6 flex gap-6">
-        <Link href="/writing" className="underline">
+        <Link href="/writing" className="underline decoration-line underline-offset-4 hover:text-accent">
           Writing
         </Link>
-        <a href="mailto:rajakulendran.nirusan@gmail.com" className="underline">
+        <a href="mailto:rajakulendran.nirusan@gmail.com" className="underline decoration-line underline-offset-4 hover:text-accent">
           Email
         </a>
         <a
           href="https://www.linkedin.com/in/nirusan-rajakulendran-a4a07226/"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline"
+          className="underline decoration-line underline-offset-4 hover:text-accent"
         >
           LinkedIn
         </a>
@@ -54,7 +54,7 @@ export default function Home() {
           href="https://github.com/nrajakulendran"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline"
+          className="underline decoration-line underline-offset-4 hover:text-accent"
         >
           GitHub
         </a>

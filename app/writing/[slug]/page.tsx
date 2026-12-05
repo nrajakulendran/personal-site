@@ -24,15 +24,15 @@ export default async function PostPage({ params }: Props) {
 
   return (
     <main className="p-12 max-w-2xl mx-auto leading-relaxed">
-      <Link href="/writing" className="text-gray-500 underline">
+      <Link href="/writing" className="text-muted underline">
         ← Writing
       </Link>
 
-      <h1 className="mt-8 text-4xl font-bold">{post.title}</h1>
-      <p className="mt-2 text-sm text-gray-500">{post.date}</p>
+      <h1 className="mt-8 text-4xl font-light tracking-tight">{post.title}</h1>
+      <p className="mt-2 text-sm text-muted">{post.date}</p>
 
       <article
-        className="prose dark:prose-invert mt-10"
+        className="prose mt-10"
         dangerouslySetInnerHTML={{ __html: post.contentHtml }}
       />
     </main>
