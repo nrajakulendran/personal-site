@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect } from "react";
-import Link from "next/link";
 import { SHELL_SVG } from "./shell-drawing";
 import { SEEN_KEY } from "./intro-key";
 import "./hero.css";
@@ -29,7 +28,7 @@ export default function Hero() {
   }
 
   return (
-    <section className="hero relative mx-auto grid min-h-svh w-full max-w-[1280px] items-center gap-12 px-6 pt-16 pb-24 md:grid-cols-2 md:gap-8 md:px-10">
+    <section className="hero relative mx-auto grid min-h-[calc(100svh-4rem)] w-full max-w-[1280px] items-center gap-12 px-6 pt-16 pb-24 md:grid-cols-2 md:gap-8 md:px-10">
       <div className="intro order-2 md:order-1">
         <h1 className="text-[clamp(56px,7.4vw,108px)] leading-[0.98] font-light tracking-[-0.045em]">
           Hi there.
@@ -46,31 +45,6 @@ export default function Hero() {
           <span className="live inline-block size-[7px] rounded-full bg-accent" />
           Now planting: Mind Garden
         </p>
-        {/* Temporary until the nav ticket: keep the rest of the site reachable */}
-        <nav className="mt-8 flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs uppercase tracking-wider">
-          <Link href="/writing" className="hover:text-accent">
-            Writing
-          </Link>
-          <a href="mailto:rajakulendran.nirusan@gmail.com" className="hover:text-accent">
-            Email
-          </a>
-          <a
-            href="https://www.linkedin.com/in/nirusan-rajakulendran-a4a07226/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-accent"
-          >
-            LinkedIn
-          </a>
-          <a
-            href="https://github.com/nrajakulendran"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-accent"
-          >
-            GitHub
-          </a>
-        </nav>
       </div>
 
       <div className="move order-1 flex justify-center md:order-2">

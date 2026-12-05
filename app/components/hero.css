@@ -53,8 +53,12 @@
   .hero .move { animation: slideRight 1.8s cubic-bezier(.65,0,.25,1) 22s both; }
 }
 
+/* the nav bar and footer arrive with the intro on a first visit to the home page */
+body:has(.hero) :is(.site-header, .site-footer) { opacity: 0; animation: arrive 1.2s ease 23s both; }
+
 /* return visits and "Skip intro": jump to the finished state */
 .intro-seen .hero :is(.ink, .leaf, .fade, .bloom, .twinkle, .stem, .stem2, .intro, .move) { animation-delay: 0s !important; animation-duration: .01s !important; }
+.intro-seen body:has(.hero) :is(.site-header, .site-footer) { animation: none; opacity: 1; }
 .intro-seen .hero .sway { animation-delay: 0s; }
 .intro-seen .hero :is(.drop, .ripple, .gust, .seedfly, .puff, .skipbtn) { display: none; }
 
@@ -66,5 +70,6 @@
   .hero .stem2 { stroke-width: 3.2; }
   .hero :is(.bloom, .fade, .twinkle, .intro, .move) { animation: none !important; opacity: 1; transform: none; filter: none; }
   .hero :is(.sway, .live) { animation: none !important; }
+  body:has(.hero) :is(.site-header, .site-footer) { animation: none; opacity: 1; }
   .hero :is(.drop, .ripple, .gust, .seedfly, .puff, .skipbtn, .mote) { display: none; }
 }
