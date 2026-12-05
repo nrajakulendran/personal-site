@@ -31,20 +31,16 @@ export default function Hero() {
   return (
     <section className="hero relative mx-auto grid min-h-svh w-full max-w-[1280px] items-center gap-12 px-6 pt-16 pb-24 md:grid-cols-2 md:gap-8 md:px-10">
       <div className="intro order-2 md:order-1">
-        <p className="font-mono text-xs uppercase tracking-wider text-muted">
-          Toronto · 43.65° N, 79.38° W
-        </p>
-        <h1 className="mt-7 text-[clamp(56px,7.4vw,108px)] leading-[0.98] font-light tracking-[-0.045em]">
+        <h1 className="text-[clamp(56px,7.4vw,108px)] leading-[0.98] font-light tracking-[-0.045em]">
           Hi there.
         </h1>
         <p className="mt-7 max-w-[470px] text-2xl leading-snug">
-          I’m Nirusan, and this is where I{" "}
+          I’m Nirusan, and this is where I’ll{" "}
           <span className="font-serif italic">share what’s on my mind.</span>
         </p>
         <p className="mt-5 max-w-[470px] text-[17px] leading-relaxed text-muted">
-          Half-baked ideas, things I’m teaching myself to make, and the odd opinion I might
-          regret. If something here gets you thinking, or you think I’ve got it backwards, say
-          hello.
+          Half-baked ideas, things I’m teaching myself to make, and the odd opinion. If
+          something here gets you thinking, or you think I’ve got it backwards, say hello.
         </p>
         <p className="mt-10 flex items-center gap-2.5 font-mono text-xs uppercase tracking-wider text-muted">
           <span className="live inline-block size-[7px] rounded-full bg-accent" />
