@@ -2,7 +2,10 @@ import Link from "next/link";
 import ShellIcon from "./ShellIcon";
 
 // Links show only for pages that exist. Add About and Subscribe as they ship.
-const links = [{ href: "/writing", label: "Writing" }];
+const links = [
+  { href: "/about", label: "About" },
+  { href: "/writing", label: "Writing" },
+];
 
 export default function SiteHeader() {
   return (
