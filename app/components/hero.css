@@ -114,3 +114,9 @@ body:has(.hero) :is(.site-header, .site-footer) { opacity: 0; animation: arrive 
   .hero .bloom { animation: none !important; opacity: 1; transform: scale(1.4); transform-box: fill-box; transform-origin: center; }
   .hero :is(.cycleleaf, .bee) { display: none; }
 }
+
+/* ---- SITE-21: the shell's fill washes in after its outline, top to bottom ---- */
+@keyframes wash { 0% { clip-path: polygon(0% -60%, 100% -60%, 100.0% -14.9%, 92.9% -11.6%, 85.7% -8.4%, 78.6% -7.0%, 71.4% -8.1%, 64.3% -11.1%, 57.1% -14.6%, 50.0% -16.8%, 42.9% -16.6%, 35.7% -14.2%, 28.6% -10.7%, 21.4% -7.8%, 14.3% -7.0%, 7.1% -8.7%, 0.0% -12.0%); } 50% { clip-path: polygon(0% -60%, 100% -60%, 100.0% 46.0%, 92.9% 45.0%, 85.7% 46.4%, 78.6% 49.6%, 71.4% 53.0%, 64.3% 54.9%, 57.1% 54.4%, 50.0% 51.7%, 42.9% 48.2%, 35.7% 45.6%, 28.6% 45.1%, 21.4% 47.1%, 14.3% 50.5%, 7.1% 53.7%, 0.0% 55.0%); } 100% { clip-path: polygon(0% -60%, 100% -60%, 100.0% 118.2%, 92.9% 114.8%, 85.7% 111.6%, 78.6% 110.0%, 71.4% 110.9%, 64.3% 113.8%, 57.1% 117.3%, 50.0% 119.7%, 42.9% 119.7%, 35.7% 117.4%, 28.6% 114.0%, 21.4% 111.0%, 14.3% 110.0%, 7.1% 111.5%, 0.0% 114.7%); } }
+.hero .wash { clip-path: polygon(0% -60%, 100% -60%, 100.0% -14.9%, 92.9% -11.6%, 85.7% -8.4%, 78.6% -7.0%, 71.4% -8.1%, 64.3% -11.1%, 57.1% -14.6%, 50.0% -16.8%, 42.9% -16.6%, 35.7% -14.2%, 28.6% -10.7%, 21.4% -7.8%, 14.3% -7.0%, 7.1% -8.7%, 0.0% -12.0%); animation: wash 1.7s cubic-bezier(.45,.05,.35,1) forwards; }
+.intro-seen .hero .wash { animation-delay: 0s !important; animation-duration: .01s !important; }
+@media (prefers-reduced-motion: reduce) { .hero .wash { animation: none !important; clip-path: none; } }
