@@ -49,7 +49,7 @@ export default function Hero() {
 
       <div className="move order-1 flex justify-center md:order-2">
         <div
-          className="w-full max-w-[360px] md:max-w-[min(560px,calc((100svh-11rem)*0.96))]"
+          className="w-full max-w-[360px] md:max-w-[min(560px,calc((100svh-11rem)*0.92))]"
           dangerouslySetInnerHTML={{ __html: SHELL_SVG }}
         />
       </div>
