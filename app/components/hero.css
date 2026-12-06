@@ -7,7 +7,7 @@
 .hero .acc-f { fill: var(--color-accent); }
 
 @keyframes drawIn { to { stroke-dashoffset: 0; } }
-@keyframes fillIn { to { fill-opacity: .22; } }
+@keyframes fillIn { to { fill-opacity: 1; } }
 @keyframes sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(1.6deg); } }
 @keyframes fadeIn { to { opacity: 1; } }
 @keyframes tw { 0% { opacity: 0; transform: scale(.2) rotate(0); } 40% { opacity: 1; transform: scale(1) rotate(45deg); } 100% { opacity: .85; transform: scale(.8) rotate(90deg); } }
@@ -65,7 +65,7 @@ body:has(.hero) :is(.site-header, .site-footer) { opacity: 0; animation: arrive 
 /* people who turn off motion: the finished drawing, no movement */
 @media (prefers-reduced-motion: reduce) {
   .hero .ink { animation: none !important; stroke-dashoffset: 0; }
-  .hero .leaf { animation: none !important; fill-opacity: .22; }
+  .hero .leaf { animation: none !important; fill-opacity: 1; }
   .hero .stem { stroke-width: 5.5; }
   .hero .stem2 { stroke-width: 3.2; }
   .hero :is(.bloom, .fade, .twinkle, .intro, .move) { animation: none !important; opacity: 1; transform: none; filter: none; }
