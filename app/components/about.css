@@ -15,10 +15,10 @@
 @keyframes ab-ssway{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
 @keyframes ab-arrive{from{opacity:0;transform:translateY(14px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes ab-fly{0.0%{opacity:0;transform:translate(209.9px,89.9px) rotate(0deg) scale(1)}2.9%{opacity:1;transform:translate(209.9px,89.9px) rotate(0deg) scale(1)}8.6%{opacity:1;transform:translate(209.9px,89.9px) rotate(-4deg) scale(1)}12.2%{opacity:1;transform:translate(235.9px,59.9px) rotate(10deg) scale(1.2)}18.0%{opacity:1;transform:translate(330.0px,190.0px) rotate(-8deg) scale(1.7)}24.5%{opacity:1;transform:translate(300.0px,270.0px) rotate(6deg) scale(2.4)}32.4%{opacity:1;transform:translate(285.0px,288.0px) rotate(-6deg) scale(2.4)}40.3%{opacity:1;transform:translate(312.0px,266.0px) rotate(6deg) scale(2.4)}48.2%{opacity:1;transform:translate(290.0px,286.0px) rotate(-5deg) scale(2.4)}55.4%{opacity:1;transform:translate(310.0px,180.0px) rotate(6deg) scale(1.8)}60.4%{opacity:1;transform:translate(300.0px,98.0px) rotate(-6deg) scale(1.3)}64.7%{opacity:1;transform:translate(318.0px,90.0px) rotate(5deg) scale(1.3)}68.3%{opacity:1;transform:translate(362.0px,403.3px) rotate(-4deg) scale(1.1)}71.2%{opacity:1;transform:translate(392.0px,479.3px) rotate(0deg) scale(0.9)}74.8%{opacity:1;transform:translate(392.0px,479.3px) rotate(4deg) scale(0.9)}80.6%{opacity:1;transform:translate(372.0px,433.3px) rotate(-4deg) scale(1.0)}87.8%{opacity:1;transform:translate(320.0px,380.0px) rotate(-6deg) scale(1.2)}94.2%{opacity:1;transform:translate(365.0px,450.0px) rotate(4deg) scale(1.1)}100.0%{opacity:1;transform:translate(371.0px,474.0px) rotate(0deg) scale(1)}}
-.about .land{stroke-dasharray:1;stroke-dashoffset:1;animation:ab-drawIn 3.6s cubic-bezier(.5,.1,.3,1) .3s forwards}
+.about .land{stroke-dasharray:1 2;stroke-dashoffset:1.01;animation:ab-drawIn 3.6s cubic-bezier(.5,.1,.3,1) .3s forwards}
 .about .jdot{opacity:0;animation:ab-fadeIn .6s ease 4s forwards}
 .about .mapzoom{transform-box:view-box;animation:ab-zoomPast 2.2s cubic-bezier(.5,0,.75,0) 5.6s forwards}
-.about .ca{stroke-dasharray:1;stroke-dashoffset:1;animation:ab-drawIn 2.6s cubic-bezier(.5,.1,.3,1) 10.8s forwards}
+.about .ca{stroke-dasharray:1 2;stroke-dashoffset:1.01;animation:ab-drawIn 2.6s cubic-bezier(.5,.1,.3,1) 10.8s forwards}
 .about .tdot{opacity:0;animation:ab-fadeIn .5s ease 13.5s forwards,ab-fadeOut .3s ease 14.2s forwards}
 .about .cazoom{transform-box:view-box;animation:ab-zoomTo 1.6s cubic-bezier(.55,0,.75,.2) 14.2s forwards}
 .about .tag{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;fill:#6b6b6b;stroke:none;opacity:0}
@@ -26,7 +26,7 @@
 .about .ocean{opacity:0;animation:ab-inOut 5.2s ease 6.9s forwards}
 .about .scroll{animation-name:ab-scroll;animation-timing-function:linear;animation-iteration-count:infinite}
 .about .gust{opacity:0;stroke-dasharray:.35 1;stroke-dashoffset:1.3;animation-name:ab-gust;animation-timing-function:cubic-bezier(.4,0,.3,1);animation-fill-mode:forwards}
-.about .tink{stroke-dasharray:1;stroke-dashoffset:1;animation-name:ab-drawIn;animation-timing-function:cubic-bezier(.6,.1,.2,1);animation-fill-mode:forwards}
+.about .tink{stroke-dasharray:1 2;stroke-dashoffset:1.01;animation-name:ab-drawIn;animation-timing-function:cubic-bezier(.6,.1,.2,1);animation-fill-mode:forwards}
 .about .lake{opacity:0;animation:ab-fadeIn 1.4s ease 17.1s forwards}
 .about .seedfly{opacity:0;animation:ab-fly 13.9s ease-in-out 4.2s forwards}
 .about .seedsway{transform-box:fill-box;transform-origin:50% 0%;animation:ab-ssway 1.2s ease-in-out infinite alternate}
