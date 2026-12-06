@@ -5,8 +5,8 @@ import { SHELL_SVG } from "./shell-drawing";
 import { SEEN_KEY } from "./intro-key";
 import "./hero.css";
 
-// The intro finishes arriving at about 24 s; after that, count the visit as seen.
-const INTRO_DONE_MS = 24000;
+// The intro finishes arriving at about 15 s; after that, count the visit as seen.
+const INTRO_DONE_MS = 15000;
 
 function rememberSeen() {
   try {
